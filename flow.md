@@ -9,8 +9,7 @@
 * contains N vertices in "x y z"(float).
 * contains M faces in "num i i i ..."(int).
 
-## DONE
-## parse file to struct
+## DONE - parse file to struct
 
 ## ray from eye to each screen and judge collision.
 
