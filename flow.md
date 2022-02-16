@@ -10,6 +10,11 @@
 * contains M faces in "num i i i ..."(int).
 
 ## DONE - parse file to struct
+* open filestream
+* set elem_vertexe, face.
+* read each vertexes.
+* read each faces.
+** if face is not triangle, convert face to some triangles.
 
 ## ray from eye to each screen and judge collision.
 
