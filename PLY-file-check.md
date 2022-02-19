@@ -7,6 +7,6 @@ beginning of the line is
 -> digit = 
 
 ```mermaid
-file check flow TD
+file check flow TD;
   A[read file] --> B[check each line];
 ```
